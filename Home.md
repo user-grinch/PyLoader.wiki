@@ -29,4 +29,4 @@
 * [write_memory]()
 
 ## Unsupported commands
-List of these commands are [here](https://github.com/user-grinch/PyLoaderSA/blob/master/OpcodesList.txt)
+The list of these commands is [here](https://github.com/user-grinch/PyLoaderSA/blob/master/PyLoader/opcodes.txt). Consider helping out!!!
