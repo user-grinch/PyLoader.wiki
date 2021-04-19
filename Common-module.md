@@ -1,2 +1,5 @@
+* [get_game_dir]()
+* [get_working_dir]()
 * [get_pyloader_version]()
 * [key_pressed]()
+* [wait]()
