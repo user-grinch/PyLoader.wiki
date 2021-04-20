@@ -1,0 +1,8 @@
+[get_author]()
+[get_desc]()
+[get_name]()
+[get_version]()
+[author]()
+[desc]()
+[name]()
+[version]()
