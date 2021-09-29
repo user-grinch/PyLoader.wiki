@@ -20,6 +20,8 @@ while True:
 	common.wait(0) # Really important!
 ```
 
+Create a file called `HelloWorld.py` inside the **PyLoader** folder & paste them there. Then run the game and press **Tab**. A popup should come up with the text "Hello World". Yay, you're written your first PyLoader script. 
+
 ### Explanation
 At first, we're importing the modules we're gonna use. Then inside a `while` loop, we're running our code. One important thing to keep in mind is that 
 `common.wait(0)`. You can use a larger amount of time but it must be present in every loop. **Not having that wait statement may cause your game to take up high amount of CPU usage or even crash**
