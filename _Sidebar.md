@@ -1,5 +1,5 @@
-List
+### List
 [Getting started](https://github.com/user-grinch/PyLoaderSA/wiki/Getting-started)
 
-Advanced
+### Advanced
 [Extending functionality](https://github.com/user-grinch/PyLoaderSA/wiki/Extending-functionality)
