@@ -1,4 +1,4 @@
-### List
+### Basic
 [Getting started](https://github.com/user-grinch/PyLoaderSA/wiki/Getting-started)
 
 ### Advanced
