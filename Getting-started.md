@@ -1,10 +1,21 @@
-**Python** uses the [Python programming language](https://www.python.org/). If you're familiar with **Python**, you're already good to go. If not, take a look [here](https://www.python.org/about/gettingstarted/). 
+**Python** uses the [Python programming language](https://www.python.org/). If you're familiar with **Python**, you're already good to go. If not, take a look below,
+* [Python for begainers](https://www.youtube.com/watch?v=kqtD5dpn9C8)
+* [Python getting started](https://www.python.org/about/gettingstarted/). 
+* [Telusko series](https://www.youtube.com/watch?v=QXeEoD0pB3E&list=PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3&index=1)
+* [Tutorials Point](https://www.tutorialspoint.com/python/index.htm)
 
+
+## Editor
 The **PyLoader** installation instructions are the same as [here](https://github.com/user-grinch/PyLoaderSA#installation). I recommend using [Visual Studio Code](https://code.visualstudio.com/) as the editor but you're free to use anything you prefer. If you choose to use **VS Code** take a look at this [video tutorial](https://youtu.be/OFprh5zxyac) to get you started to set up your editor and IntelliSense.
 
 If you're having issues with the process, open up an issue on the repo.
 
+## Reloading functionality
+**PyLoader** supports scripts to be reloaded on runtime. Meaning you don't need to keep closing & opening your game to check every single change. There's already a premade script for that. Just put it inside your PyLoader folder. Press **Left Ctrl + R** to reload your script.
 
+[ReloadAll.py](https://github.com/user-grinch/PyLoaderSA/blob/master/examples/ReloadAll.py)
+
+## First script
 After you've done all of these, let's run the below script to check if everything's working correctly.
 
 ```
