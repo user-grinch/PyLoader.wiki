@@ -1,4 +1,4 @@
-**PyLoader** makes it really easy to access the current spawned building, object, ped, script & veh. For that, we have the `pool` module.
+**PyLoader** makes it really easy to access the currently spawned building, object, ped, script & veh. For that, we have the `pool` module.
 
 ```
 import libstd.common as common
