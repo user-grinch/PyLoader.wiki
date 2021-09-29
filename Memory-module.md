@@ -1,2 +1,0 @@
-* [ReadMemory]()
-* [WriteMemory]()
