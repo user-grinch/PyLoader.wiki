@@ -26,3 +26,4 @@ Create a file called `HelloWorld.py` inside the **PyLoader** folder & paste them
 At first, we're importing the modules we're gonna use. Then inside a `while` loop, we're running our code. One important thing to keep in mind is that 
 `common.wait(0)`. You can use a larger amount of time but it must be present in every loop. **Not having that wait statement may cause your game to take up high amount of CPU usage or even crash**
 
+If you're interested to check some more examples, check [here](https://github.com/user-grinch/PyLoaderSA/tree/master/examples)
