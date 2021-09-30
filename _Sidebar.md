@@ -4,4 +4,5 @@
 * [Pools](https://github.com/user-grinch/PyLoaderSA/wiki/Pools)
 
 ### Advanced
+* [Building from source](https://github.com/user-grinch/PyLoaderSA/wiki/Building-from-source)
 * [Extending functionality](https://github.com/user-grinch/PyLoaderSA/wiki/Extending-functionality)
