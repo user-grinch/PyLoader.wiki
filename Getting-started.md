@@ -15,6 +15,13 @@ If you're having issues with the process, open up an issue on the repo.
 
 [ReloadAll.py](https://github.com/user-grinch/PyLoaderSA/blob/master/examples/ReloadAll.py)
 
+## Directory structure
+**PyLoader** has a structured directory system. Try to follow them to avoid issues.<br/>
+* ```PyLoader\.``` is where **PyLoader** scripts are placed. The loader searches for all ```.py``` files & loads or reloads them.
+* ```PyLoader\python``` is reserved for first-party python files & modules.
+* ```PyLoader\libstd``` is reserved for PyLoader files & modules. 
+* ```PyLoader\lib``` is where you'd want to put your modules. Create a folder inside with a unique name and put them there so it doesn't cause issues with other mods.
+
 ## First script
 After you've done all of these, let's run the below script to check if everything's working correctly.
 
