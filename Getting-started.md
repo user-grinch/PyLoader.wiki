@@ -28,12 +28,12 @@ After you've done all of these, let's run the below script to check if everythin
 ```
 # HelloWorld.py
 import libstd.common as common
-from libstd.hud import *
+from libstd.game_sa.hud import *
 from libstd.vk_codes import *
 
 while True:
 	if common.key_pressed(keys.VK_TAB):
-		Hud.set_help_message("Hello World")
+		CHud.set_help_message("Hello World")
 
 	common.wait(0) # Really important!
 ```
