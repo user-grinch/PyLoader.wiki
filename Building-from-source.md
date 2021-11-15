@@ -1,5 +1,5 @@
 To build your need the following installed,
-* [Build Tools 2019](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2019)
+* [Build Tools 2022](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022)
 * [Plugin SDK](https://github.com/DK22Pac/plugin-sdk)
 * [Python 3.8 x86](https://www.python.org/downloads/)
 
