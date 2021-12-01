@@ -1,1 +1,1 @@
-Welcome to the PyLoaderSA wiki!
+**PyLoader** is a **Python** script loader for Grand Theft Auto SanAndreas Classic. To get started follow the **Getting Started** guide [here](https://github.com/user-grinch/PyLoaderSA/wiki/Getting-started).
