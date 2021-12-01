@@ -1,4 +1,4 @@
-**Python** uses the [Python programming language](https://www.python.org/). If you're familiar with **Python**, you're already good to go. If not, take a look below,
+**PyLoader** uses the [Python programming language](https://www.python.org/). If you're familiar with **Python**, you're already good to go. If not, take a look below,
 * [Python for begainers](https://www.youtube.com/watch?v=kqtD5dpn9C8)
 * [Python getting started](https://www.python.org/about/gettingstarted/). 
 * [Telusko series](https://www.youtube.com/watch?v=QXeEoD0pB3E&list=PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3&index=1)
