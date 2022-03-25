@@ -25,7 +25,7 @@ If you're having issues with the process, open up an issue on the repo.
 ## First script
 After you've done all of these, let's run the below script to check if everything's working correctly.
 
-```
+```py
 # HelloWorld.py
 import libstd.common as common
 from libstd.game_sa.hud import *
