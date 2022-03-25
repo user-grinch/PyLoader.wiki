@@ -1,7 +1,7 @@
 Events are a form of a callback function. When a certain event is triggered ( game start, script termination, etc ) the appropriate function for that gets called.
 
 A common example would be the script termination event. Whenever your script is terminated ( error or exit ), this event is triggered. You can handle any necessary cleanup from there. 
-```
+```py
 import libstd.common as common
 
 # Can be used for necessary cleanup
